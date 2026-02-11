@@ -9,15 +9,15 @@ environments. DAVE-DETR is introduced alongside the **DAVE (Diverse
 Atomic Visual Elements)** dataset.
 https://huggingface.co/datasets/XijunWang/DAVE (COCO format)
 
-------------------------------------------------------------------------
 
- <summary> Highlights</summary>
+<details>
+<summary> Highlights </summary>
 
 -   Transformer-based detector with structured query generation and redundancy reduction with class-agnostic NMS to improve proposal diversity and reduce duplicate detections in crowded VRU scenes.
 -   Achieves state-of-the-art results on the DAVE benchmark, reaching 0.292 AP50 and 0.712 ARL, outperforming recent DETR-based detectors on vulnerable road user detection.
 
+</details>
 
-------------------------------------------------------------------------
 
 ## Detection Dataset Format
 
